@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2640" height="1620" viewBox="0 0 2640 1620">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+
+<style>
+  text {
+    font-family: 'Inter', 'DejaVu Sans', Arial, sans-serif;
+    fill: #000000;
+  }
+  .title {
+    font-size: 32px;
+    font-weight: 800;
+    fill: #222222;
+    letter-spacing: 0.4px;
+  }
+  .legend {
+    font-size: 14.5px;
+    font-weight: 500;
+    fill: #333333;
+  }
+  .entity-text {
+    font-size: 20px;
+    font-weight: 700;
+  }
+  .rel-text {
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .attr-text {
+    font-size: 15.5px;
+    font-weight: 600;
+  }
+  .pk-text {
+    font-size: 15.5px;
+    font-weight: 700;
+  }
+  .fk-text {
+    font-size: 15px;
+    font-weight: 600;
+  }
+  .card-text {
+    font-size: 21px;
+    font-weight: 800;
+    fill: #111111;
+  }
+  .shape {
+    fill: #2da2bf;
+    stroke: #111111;
+    stroke-width: 2.2;
+    stroke-linejoin: miter;
+  }
+  .attr-shape {
+    fill: #2da2bf;
+    stroke: #111111;
+    stroke-width: 2.0;
+  }
+  .attr-inner {
+    fill: none;
+    stroke: #111111;
+    stroke-width: 1.8;
+  }
+  .attr-derived {
+    fill: #2da2bf;
+    stroke: #111111;
+    stroke-width: 2.2;
+    stroke-dasharray: 8,4,2.2,4;
+  }
+  .conn {
+    stroke: #111111;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+  }
+</style>
+
+<text x="1320.0" y="52" text-anchor="middle" class="title">ENTITY RELATIONSHIP DIAGRAM (ERD) - SISTEM PEMBAYARAN UKT DAN PG</text>
+<line x1="620.0" y1="355.0" x2="1190.0" y2="355.0" class="conn"/>
+<line x1="1190.0" y1="358.6" x2="1800.0" y2="358.6" class="conn"/>
+<line x1="1190.0" y1="351.4" x2="1800.0" y2="351.4" class="conn"/>
+<line x1="1800.0" y1="355.0" x2="1800.0" y2="730.0" class="conn"/>
+<line x1="1796.4" y1="730.0" x2="1796.4" y2="1110.0" class="conn"/>
+<line x1="1803.6" y1="730.0" x2="1803.6" y2="1110.0" class="conn"/>
+<line x1="620.0" y1="635.0" x2="620.0" y2="872.0" class="conn"/>
+<line x1="616.4" y1="872.0" x2="616.4" y2="1110.0" class="conn"/>
+<line x1="623.6" y1="872.0" x2="623.6" y2="1110.0" class="conn"/>
+<line x1="620.0" y1="1113.6" x2="1235.0" y2="1113.6" class="conn"/>
+<line x1="620.0" y1="1106.4" x2="1235.0" y2="1106.4" class="conn"/>
+<line x1="1235.0" y1="1110.0" x2="1800.0" y2="1110.0" class="conn"/>
+<line x1="505.0" y1="327.1" x2="375.5" y2="281.4" class="conn"/>
+<line x1="576.9" y1="317.0" x2="516.0" y2="222.9" class="conn"/>
+<line x1="631.4" y1="317.0" x2="640.3" y2="230.9" class="conn"/>
+<line x1="710.5" y1="317.0" x2="790.7" y2="260.5" class="conn"/>
+<line x1="505.0" y1="361.8" x2="391.8" y2="373.4" class="conn"/>
+<line x1="1685.0" y1="325.0" x2="1570.1" y2="271.8" class="conn"/>
+<line x1="1762.0" y1="317.0" x2="1705.8" y2="219.1" class="conn"/>
+<line x1="1813.9" y1="317.0" x2="1825.4" y2="230.3" class="conn"/>
+<line x1="1788.9" y1="187.7" x2="1802.6" y2="122.3" class="conn"/>
+<line x1="1923.2" y1="188.5" x2="1901.0" y2="121.5" class="conn"/>
+<line x1="1883.3" y1="317.0" x2="2006.8" y2="236.2" class="conn"/>
+<line x1="1915.0" y1="340.1" x2="2099.7" y2="308.5" class="conn"/>
+<line x1="1915.0" y1="366.6" x2="2101.5" y2="391.8" class="conn"/>
+<line x1="1903.8" y1="393.0" x2="2072.4" y2="475.7" class="conn"/>
+<line x1="490.0" y1="602.0" x2="381.9" y2="556.6" class="conn"/>
+<line x1="490.0" y1="635.0" x2="365.0" y2="635.0" class="conn"/>
+<line x1="490.0" y1="668.0" x2="387.7" y2="713.4" class="conn"/>
+<line x1="750.0" y1="601.0" x2="861.8" y2="556.8" class="conn"/>
+<line x1="750.0" y1="635.0" x2="871.0" y2="635.0" class="conn"/>
+<line x1="750.0" y1="669.0" x2="836.6" y2="713.2" class="conn"/>
+<line x1="568.5" y1="1072.0" x2="420.4" y2="901.0" class="conn"/>
+<line x1="521.7" y1="1072.0" x2="338.3" y2="974.7" class="conn"/>
+<line x1="490.0" y1="1089.4" x2="314.7" y2="1049.2" class="conn"/>
+<line x1="490.0" y1="1114.6" x2="287.9" y2="1124.0" class="conn"/>
+<line x1="490.0" y1="1140.5" x2="318.2" y2="1198.8" class="conn"/>
+<line x1="538.6" y1="1148.0" x2="330.2" y2="1273.6" class="conn"/>
+<line x1="574.0" y1="1148.0" x2="377.5" y2="1352.8" class="conn"/>
+<line x1="598.8" y1="1148.0" x2="478.8" y2="1426.4" class="conn"/>
+<line x1="624.8" y1="1148.0" x2="651.7" y2="1438.2" class="conn"/>
+<line x1="652.2" y1="1148.0" x2="834.3" y2="1414.4" class="conn"/>
+<line x1="680.6" y1="1148.0" x2="894.2" y2="1330.7" class="conn"/>
+<line x1="728.4" y1="1148.0" x2="887.0" y2="1236.1" class="conn"/>
+<line x1="741.6" y1="1072.0" x2="826.4" y2="1018.1" class="conn"/>
+<line x1="1848.6" y1="1072.0" x2="2007.2" y2="911.6" class="conn"/>
+<line x1="1904.1" y1="1072.0" x2="2087.3" y2="984.3" class="conn"/>
+<line x1="1935.0" y1="1095.0" x2="2074.8" y2="1068.0" class="conn"/>
+<line x1="2334.1" y1="1060.4" x2="2408.3" y2="1019.6" class="conn"/>
+<line x1="2334.5" y1="1069.1" x2="2410.0" y2="1105.9" class="conn"/>
+<line x1="1935.0" y1="1126.7" x2="2086.9" y2="1156.7" class="conn"/>
+<line x1="1904.1" y1="1148.0" x2="2087.3" y2="1235.7" class="conn"/>
+<line x1="1848.4" y1="1148.0" x2="1986.4" y2="1313.3" class="conn"/>
+<line x1="1814.7" y1="1148.0" x2="1874.0" y2="1369.8" class="conn"/>
+<line x1="1784.0" y1="1148.0" x2="1723.5" y2="1370.1" class="conn"/>
+<rect x="505.0" y="317.0" width="230" height="76" class="shape"/>
+<text x="620" y="355" text-anchor="middle" dominant-baseline="central" class="entity-text">prodi</text>
+<rect x="1685.0" y="317.0" width="230" height="76" class="shape"/>
+<text x="1800" y="355" text-anchor="middle" dominant-baseline="central" class="entity-text">mahasiswa</text>
+<rect x="490.0" y="597.0" width="260" height="76" class="shape"/>
+<text x="620" y="635" text-anchor="middle" dominant-baseline="central" class="entity-text">channel_payment</text>
+<rect x="490.0" y="1072.0" width="260" height="76" class="shape"/>
+<text x="620" y="1110" text-anchor="middle" dominant-baseline="central" class="entity-text">transaksi_bayar</text>
+<rect x="1665.0" y="1072.0" width="270" height="76" class="shape"/>
+<text x="1800" y="1110" text-anchor="middle" dominant-baseline="central" class="entity-text">tagihan_semester</text>
+<polygon points="1190,302.0 1295.0,355 1190,408.0 1085.0,355" class="shape"/>
+<text x="1190" y="355" text-anchor="middle" dominant-baseline="central" class="rel-text">memiliki</text>
+<text x="762" y="332" text-anchor="middle" dominant-baseline="central" class="card-text">1</text>
+<text x="1655" y="330" text-anchor="middle" dominant-baseline="central" class="card-text">M</text>
+<polygon points="1800,676.0 1910.0,730 1800,784.0 1690.0,730" class="shape"/>
+<text x="1800" y="730" text-anchor="middle" dominant-baseline="central" class="rel-text">mempunyai</text>
+<text x="1774" y="420" text-anchor="middle" dominant-baseline="central" class="card-text">1</text>
+<text x="1770" y="1045" text-anchor="middle" dominant-baseline="central" class="card-text">M</text>
+<polygon points="620,818.0 735.0,872 620,926.0 505.0,872" class="shape"/>
+<text x="620" y="872" text-anchor="middle" dominant-baseline="central" class="rel-text">menggunakan</text>
+<text x="645" y="700" text-anchor="middle" dominant-baseline="central" class="card-text">1</text>
+<text x="650" y="1045" text-anchor="middle" dominant-baseline="central" class="card-text">M</text>
+<polygon points="1235,1057.0 1340.0,1110 1235,1163.0 1130.0,1110" class="shape"/>
+<text x="1235" y="1110" text-anchor="middle" dominant-baseline="central" class="rel-text">menerima</text>
+<text x="780" y="1085" text-anchor="middle" dominant-baseline="central" class="card-text">M</text>
+<text x="1638" y="1088" text-anchor="middle" dominant-baseline="central" class="card-text">1</text>
+<ellipse cx="290" cy="275" rx="88" ry="27" class="attr-shape"/>
+<text x="290" y="273" text-anchor="middle" dominant-baseline="central" class="pk-text">kode_prodi</text>
+<line x1="245.0" y1="287.0" x2="335.0" y2="287.0" stroke="#000000" stroke-width="2.0"/>
+<ellipse cx="450" cy="205" rx="88" ry="27" class="attr-shape"/>
+<text x="450" y="205" text-anchor="middle" dominant-baseline="central" class="attr-text">nama_prodi</text>
+<ellipse cx="665" cy="205" rx="86" ry="27" class="attr-shape"/>
+<text x="665" y="205" text-anchor="middle" dominant-baseline="central" class="attr-text">jenjang</text>
+<ellipse cx="870" cy="250" rx="86" ry="27" class="attr-shape"/>
+<text x="870" y="250" text-anchor="middle" dominant-baseline="central" class="attr-text">fakultas</text>
+<ellipse cx="280" cy="375" rx="112" ry="27" class="attr-shape"/>
+<text x="280" y="375" text-anchor="middle" dominant-baseline="central" class="attr-text">tarif_semester</text>
+<ellipse cx="1455" cy="265" rx="119" ry="27" class="attr-shape"/>
+<text x="1455" y="263" text-anchor="middle" dominant-baseline="central" class="fk-text">kode_prodi (FK)</text>
+<line x1="1392.8" y1="277.0" x2="1517.2" y2="277.0" stroke="#000000" stroke-width="1.8" stroke-dasharray="5,3"/>
+<ellipse cx="1645" cy="200" rx="86" ry="27" class="attr-shape"/>
+<text x="1645" y="198" text-anchor="middle" dominant-baseline="central" class="pk-text">nim</text>
+<line x1="1611.0" y1="212.0" x2="1679.0" y2="212.0" stroke="#000000" stroke-width="2.0"/>
+<ellipse cx="1855" cy="205" rx="86" ry="27" class="attr-shape"/>
+<text x="1855" y="205" text-anchor="middle" dominant-baseline="central" class="attr-text">nama_mhs</text>
+<ellipse cx="1735" cy="105" rx="88" ry="27" class="attr-shape"/>
+<text x="1735" y="105" text-anchor="middle" dominant-baseline="central" class="attr-text">nama_depan</text>
+<ellipse cx="1985" cy="105" rx="106" ry="27" class="attr-shape"/>
+<text x="1985" y="105" text-anchor="middle" dominant-baseline="central" class="attr-text">nama_belakang</text>
+<ellipse cx="2085" cy="225" rx="86" ry="27" class="attr-shape"/>
+<text x="2085" y="225" text-anchor="middle" dominant-baseline="central" class="attr-text">angkatan</text>
+<ellipse cx="2185" cy="305" rx="86" ry="27" class="attr-shape"/>
+<text x="2185" y="305" text-anchor="middle" dominant-baseline="central" class="attr-text">email</text>
+<ellipse cx="2195" cy="395" rx="94" ry="32" class="attr-shape"/>
+<ellipse cx="2195" cy="395" rx="86" ry="26.5" class="attr-inner"/>
+<text x="2195" y="395" text-anchor="middle" dominant-baseline="central" class="attr-text">no_hp</text>
+<ellipse cx="2155" cy="485" rx="88" ry="27" class="attr-shape"/>
+<text x="2155" y="485" text-anchor="middle" dominant-baseline="central" class="attr-text">status_mhs</text>
+<ellipse cx="285" cy="550" rx="100" ry="27" class="attr-shape"/>
+<text x="285" y="548" text-anchor="middle" dominant-baseline="central" class="pk-text">kode_channel</text>
+<line x1="231.0" y1="562.0" x2="339.0" y2="562.0" stroke="#000000" stroke-width="2.0"/>
+<ellipse cx="265" cy="635" rx="100" ry="27" class="attr-shape"/>
+<text x="265" y="635" text-anchor="middle" dominant-baseline="central" class="attr-text">nama_channel</text>
+<ellipse cx="285" cy="720" rx="106" ry="27" class="attr-shape"/>
+<text x="285" y="720" text-anchor="middle" dominant-baseline="central" class="attr-text">jenis_channel</text>
+<ellipse cx="945" cy="550" rx="86" ry="27" class="attr-shape"/>
+<text x="945" y="550" text-anchor="middle" dominant-baseline="central" class="attr-text">nama_bank</text>
+<ellipse cx="965" cy="635" rx="94" ry="27" class="attr-shape"/>
+<text x="965" y="635" text-anchor="middle" dominant-baseline="central" class="attr-text">biaya_admin</text>
+<ellipse cx="945" cy="720" rx="112" ry="27" class="attr-shape"/>
+<text x="945" y="720" text-anchor="middle" dominant-baseline="central" class="attr-text">status_channel</text>
+<ellipse cx="315" cy="885" rx="131" ry="27" class="attr-shape"/>
+<text x="315" y="883" text-anchor="middle" dominant-baseline="central" class="fk-text">kode_channel (FK)</text>
+<line x1="244.4" y1="897.0" x2="385.6" y2="897.0" stroke="#000000" stroke-width="1.8" stroke-dasharray="5,3"/>
+<ellipse cx="245" cy="965" rx="100" ry="27" class="attr-shape"/>
+<text x="245" y="963" text-anchor="middle" dominant-baseline="central" class="pk-text">id_transaksi</text>
+<line x1="191.0" y1="977.0" x2="299.0" y2="977.0" stroke="#000000" stroke-width="2.0"/>
+<ellipse cx="210" cy="1045" rx="106" ry="27" class="attr-shape"/>
+<text x="210" y="1045" text-anchor="middle" dominant-baseline="central" class="attr-text">pembayaran_ke</text>
+<ellipse cx="200" cy="1125" rx="88" ry="27" class="attr-shape"/>
+<text x="200" y="1125" text-anchor="middle" dominant-baseline="central" class="attr-text">kode_bayar</text>
+<ellipse cx="215" cy="1205" rx="106" ry="27" class="attr-shape"/>
+<text x="215" y="1205" text-anchor="middle" dominant-baseline="central" class="attr-text">nominal_bayar</text>
+<ellipse cx="245" cy="1285" rx="94" ry="27" class="attr-shape"/>
+<text x="245" y="1285" text-anchor="middle" dominant-baseline="central" class="attr-text">biaya_admin</text>
+<ellipse cx="305" cy="1370" rx="94" ry="27" class="attr-derived"/>
+<text x="305" y="1370" text-anchor="middle" dominant-baseline="central" class="attr-text">total_bayar</text>
+<ellipse cx="430" cy="1450" rx="100" ry="27" class="attr-shape"/>
+<text x="430" y="1450" text-anchor="middle" dominant-baseline="central" class="attr-text">waktu_dibuat</text>
+<ellipse cx="665" cy="1465" rx="106" ry="27" class="attr-shape"/>
+<text x="665" y="1465" text-anchor="middle" dominant-baseline="central" class="attr-text">waktu_expired</text>
+<ellipse cx="895" cy="1435" rx="94" ry="27" class="attr-shape"/>
+<text x="895" y="1435" text-anchor="middle" dominant-baseline="central" class="attr-text">waktu_bayar</text>
+<ellipse cx="995" cy="1345" rx="119" ry="27" class="attr-shape"/>
+<text x="995" y="1345" text-anchor="middle" dominant-baseline="central" class="attr-text">no_referensi_pg</text>
+<ellipse cx="1005" cy="1245" rx="125" ry="27" class="attr-shape"/>
+<text x="1005" y="1245" text-anchor="middle" dominant-baseline="central" class="attr-text">status_transaksi</text>
+<ellipse cx="940" cy="1010" rx="119" ry="27" class="attr-shape"/>
+<text x="940" y="1008" text-anchor="middle" dominant-baseline="central" class="fk-text">no_invoice (FK)</text>
+<line x1="877.8" y1="1022.0" x2="1002.2" y2="1022.0" stroke="#000000" stroke-width="1.8" stroke-dasharray="5,3"/>
+<ellipse cx="2075" cy="895" rx="86" ry="27" class="attr-shape"/>
+<text x="2075" y="893" text-anchor="middle" dominant-baseline="central" class="fk-text">nim (FK)</text>
+<line x1="2036.0" y1="907.0" x2="2114.0" y2="907.0" stroke="#000000" stroke-width="1.8" stroke-dasharray="5,3"/>
+<ellipse cx="2170" cy="975" rx="88" ry="27" class="attr-shape"/>
+<text x="2170" y="973" text-anchor="middle" dominant-baseline="central" class="pk-text">no_invoice</text>
+<line x1="2125.0" y1="987.0" x2="2215.0" y2="987.0" stroke="#000000" stroke-width="2.0"/>
+<ellipse cx="2205" cy="1065" rx="131" ry="27" class="attr-shape"/>
+<text x="2205" y="1065" text-anchor="middle" dominant-baseline="central" class="attr-text">semester_akademik</text>
+<ellipse cx="2495" cy="1015" rx="88" ry="27" class="attr-shape"/>
+<text x="2495" y="1015" text-anchor="middle" dominant-baseline="central" class="attr-text">tahun_ajar</text>
+<ellipse cx="2495" cy="1110" rx="86" ry="27" class="attr-shape"/>
+<text x="2495" y="1110" text-anchor="middle" dominant-baseline="central" class="attr-text">periode</text>
+<ellipse cx="2205" cy="1160" rx="119" ry="27" class="attr-shape"/>
+<text x="2205" y="1160" text-anchor="middle" dominant-baseline="central" class="attr-text">nominal_tagihan</text>
+<ellipse cx="2170" cy="1245" rx="88" ry="27" class="attr-shape"/>
+<text x="2170" y="1245" text-anchor="middle" dominant-baseline="central" class="attr-text">tgl_terbit</text>
+<ellipse cx="2080" cy="1330" rx="119" ry="27" class="attr-shape"/>
+<text x="2080" y="1330" text-anchor="middle" dominant-baseline="central" class="attr-text">tgl_jatuh_tempo</text>
+<ellipse cx="1910" cy="1395" rx="100" ry="27" class="attr-derived"/>
+<text x="1910" y="1395" text-anchor="middle" dominant-baseline="central" class="attr-text">sisa_tagihan</text>
+<ellipse cx="1680" cy="1395" rx="112" ry="27" class="attr-shape"/>
+<text x="1680" y="1395" text-anchor="middle" dominant-baseline="central" class="attr-text">status_tagihan</text>
+<text x="1320.0" y="1594" text-anchor="middle" class="legend">Keterangan: Garis bawah tegas = Atribut Kunci (PK)  |  Garis bawah putus-putus (FK) = Foreign Key  |  Oval bercabang = Komposit  |  Oval ganda = Multivalue  |  Oval putus-titik = Derivatif  |  Garis ganda (==) = Total Participation</text>
+</svg>
